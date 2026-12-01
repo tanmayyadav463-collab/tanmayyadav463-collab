@@ -5,7 +5,7 @@
 ### Java Full-Stack Developer in the making · B.Sc. Computer Science student
 
 <a href="https://www.linkedin.com/in/tanmay-yadav-a374b3404"><img src="https://img.shields.io/badge/LinkedIn-00F5D4?style=for-the-badge&logo=linkedin&logoColor=0B1020" alt="LinkedIn" /></a>
-<a href="mailto:YOUR_EMAIL@example.com"><img src="https://img.shields.io/badge/Email-9D4EDD?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Tanmay" /></a>
+<a href="mailto:tanmayyadav463@gmail.com"><img src="https://img.shields.io/badge/Email-9D4EDD?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Tanmay" /></a>
 <img src="https://komarev.com/ghpvc/?username=TanmayYadav732&style=for-the-badge&color=00F5D4&label=PROFILE+VIEWS" alt="Profile views" />
 
 </div>
